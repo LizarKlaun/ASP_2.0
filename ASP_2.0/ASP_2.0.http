@@ -1,0 +1,6 @@
+@ASP_2._0_HostAddress = http://localhost:5130
+
+GET {{ASP_2._0_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
